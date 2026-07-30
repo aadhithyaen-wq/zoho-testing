@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | MediCare+</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">✚</span>
+          <span>MediCare+</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="doctors.html">Doctors</a>
+          <a href="appointment.html">Appointment</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark/light mode">☀︎</button>
+          <a href="appointment.html" class="btn">Book Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <div class="hero-inline">
+        <h2>Get in touch with MediCare+</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Visit or Call</h3>
+          <div class="info-list">
+            <div>📍 128 Health Avenue, New York, NY</div>
+            <div>📞 +1 (555) 210-0199</div>
+            <div>✉️ care@medicareplus.com</div>
+          </div>
+          <div class="map-placeholder">Google Maps placeholder</div>
+        </div>
+        <div class="form-card">
+          <h3>Contact Form</h3>
+          <form data-validate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="btn" type="submit">Send Message</button>
+            <div class="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 MediCare+. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">x</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>

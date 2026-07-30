@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment | MediCare+</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">✚</span>
+          <span>MediCare+</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="doctors.html">Doctors</a>
+          <a href="appointment.html" class="active">Appointment</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark/light mode">☀︎</button>
+          <a href="appointment.html" class="btn">Book Now</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <div class="hero-inline">
+        <h2>Book your healthcare appointment</h2>
+      </div>
+      <div class="page-intro">
+        <p>Please complete the form below and our team will contact you shortly to confirm your visit.</p>
+      </div>
+      <div class="form-card">
+        <form data-validate>
+          <div class="grid-2">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" required />
+            </div>
+            <div class="form-group">
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender" required>
+                <option value="">Select</option>
+                <option>Female</option>
+                <option>Male</option>
+                <option>Non-binary</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="department">Department</label>
+              <select id="department" name="department" required>
+                <option value="">Select</option>
+                <option>Cardiology</option>
+                <option>Orthopedics</option>
+                <option>Pediatrics</option>
+                <option>Neurology</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="doctor">Preferred Doctor</label>
+              <select id="doctor" name="doctor" required>
+                <option value="">Select</option>
+                <option>Dr. Maya Chen</option>
+                <option>Dr. Daniel Brooks</option>
+                <option>Dr. Aisha Rahman</option>
+                <option>Dr. Evan Patel</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Time</label>
+              <input id="time" name="time" type="time" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="symptoms">Symptoms</label>
+            <textarea id="symptoms" name="symptoms" required></textarea>
+          </div>
+          <button class="btn" type="submit">Submit Appointment</button>
+          <div class="form-message"></div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 MediCare+. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Twitter">x</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-top" aria-label="Scroll to top">↑</button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
